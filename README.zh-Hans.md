@@ -1,0 +1,88 @@
+# FUCK CANCER
+
+一个开放的肿瘤资料库，用普通人看得懂的话写，给全世界的病人和家属。
+
+[English](README.md)
+
+家里有人确诊癌症，第一个问题几乎都一样：**还能活多久？能治好吗？** 权威机构其实写过很好的答案，
+但这些资料很难读，大多只有英文，而且是按某一个国家的医疗体系写的。
+
+这个项目把这些资料重新写一遍，让普通家庭看得懂。每一页都标明每个说法的出处，谁都可以去核对。
+
+> **不是医疗建议。** 这些内容帮你看懂信息、准备好要问医生的问题，不能代替你的主治医生。
+
+> **现状：早期草稿。** 目前只有四条样板，都还没有经过医生或药师审核，请不要拿它们来做决定。
+> 我们正在找审核人，见[怎么参与](#怎么参与)。
+
+## 六个问题
+
+资料库按家属真正会问的问题来组织，顺序也按他们问的顺序：
+
+1. **还能活多久？能治好吗？**
+2. **怎么治，能活得更久、更好？**
+3. **治疗难不难受？怎么扛过去？**
+4. **要花多少钱？**
+5. **家里人该怎么做？**
+6. **以后会怎样？**
+
+每个问题下面有主题页，另外每个癌种、药物、症状和检查指标各有一页。
+
+## 现在有什么
+
+| 页面 | English | 简体中文 | 新加坡 |
+|---|---|---|---|
+| 还能活多久？（总览） | [en](content/questions/survival/en.md) | [zh-Hans](content/questions/survival/zh-Hans.md) | [SG](content/questions/survival/regions/SG.zh-Hans.md) |
+| 「5 年生存率」是什么意思 | [en](content/topics/five-year-survival/en.md) | [zh-Hans](content/topics/five-year-survival/zh-Hans.md) | [SG](content/topics/five-year-survival/regions/SG.zh-Hans.md) |
+| 结直肠癌 | [en](content/cancers/colorectal/en.md) | [zh-Hans](content/cancers/colorectal/zh-Hans.md) | [SG](content/cancers/colorectal/regions/SG.zh-Hans.md) |
+| 卡培他滨 | [en](content/drugs/capecitabine/en.md) | [zh-Hans](content/drugs/capecitabine/zh-Hans.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
+
+四条都是草稿。
+
+## 一页资料怎么组成
+
+每条资料是一个文件夹：
+
+```
+content/drugs/capecitabine/
+├── en.md              # 英文主版本
+├── zh-Hans.md         # 简体中文译本
+├── review-notes.md    # 每个说法的依据，以及请审核人确认的地方
+└── regions/
+    ├── SG.md          # 新加坡有什么不同：药名、报销、去哪里求助
+    └── SG.zh-Hans.md
+```
+
+- **内容**：全世界通用的医学知识，只写一份英文主版本。
+- **语言**：主版本的各种译本。
+- **地区**：各地不一样的部分，比如当地的生存数据、药名、能不能报销、急救电话。第一个地区是新加坡。
+
+## 我们怎么写
+
+- 站在病人和家属的心情上写，难讲的话也要讲得诚实、讲得温和。
+- 用日常的话。医学名词第一次出现时就解释。
+- 先讲方向，再给数字。每个数字都写明出处和年份。
+- 不预测某一个人会怎样。统计数字说的是一群人。
+- 每一节都标出处。关键说法要用第二个可信来源核对。
+
+主要来源有美国国家癌症研究所（NCI）、SEER、openFDA 药品说明书、MedlinePlus 和各国的癌症登记处。
+完整的来源清单，以及哪些能改写、哪些只能放链接，见[起步方案](docs/knowledge-base-plan.md)。
+
+## 怎么参与
+
+- **医生、药师、护士**：审核一页内容。每页都有一份 `review-notes.md`，列出了需要确认的地方。
+  这是我们最需要的帮助。
+- **译者**：把审核过的页面翻译成你的语言。
+- **其他国家和地区的朋友**：为你所在的地方写一份地区补充。
+- **病人和家属**：告诉我们哪里没看懂，以及你当初最希望有人告诉你的是什么。
+
+开一个 issue 就可以开始。
+
+## 项目文档
+
+- [总框架](docs/knowledge-framework.md)：资料库覆盖什么、按什么顺序做
+- [起步方案](docs/knowledge-base-plan.md)：怎么写、怎么审核、怎么上线
+
+## 许可
+
+- `content/` 里的内容：[CC BY 4.0](content/LICENSE.md)。可以自由使用、翻译和改写，注明出处即可。
+- 代码：[MIT](LICENSE)。
