@@ -11,7 +11,7 @@
 
 > **不是医疗建议。** 这些内容帮你看懂信息、准备好要问医生的问题，不能代替你的主治医生。
 
-> **现状：早期草稿。** 目前只有六条样板，都还没有经过医生或药师审核，请不要拿它们来做决定。
+> **现状：早期草稿。** 目前只有九条样板，都还没有经过医生或药师审核，请不要拿它们来做决定。
 > 我们正在找审核人，见[怎么参与](#怎么参与)。
 
 ## 六个问题
@@ -36,9 +36,12 @@
 | 结直肠癌 | [en](content/cancers/colorectal/en.md) | [zh-Hans](content/cancers/colorectal/zh-Hans.md) | [SG](content/cancers/colorectal/regions/SG.zh-Hans.md) · [HK](content/cancers/colorectal/regions/HK.zh-Hans.md) · [JP](content/cancers/colorectal/regions/JP.zh-Hans.md) · [KR](content/cancers/colorectal/regions/KR.zh-Hans.md) · [US](content/cancers/colorectal/regions/US.zh-Hans.md) · [GB-ENG](content/cancers/colorectal/regions/GB-ENG.zh-Hans.md) · [DE](content/cancers/colorectal/regions/DE.zh-Hans.md) · [NL](content/cancers/colorectal/regions/NL.zh-Hans.md) · [NO](content/cancers/colorectal/regions/NO.zh-Hans.md) |
 | 肺癌 | [en](content/cancers/lung/en.md) | [zh-Hans](content/cancers/lung/zh-Hans.md) | [SG](content/cancers/lung/regions/SG.zh-Hans.md) · [US](content/cancers/lung/regions/US.zh-Hans.md) |
 | 乳腺癌 | [en](content/cancers/breast/en.md) | [zh-Hans](content/cancers/breast/zh-Hans.md) | [SG](content/cancers/breast/regions/SG.zh-Hans.md) · [US](content/cancers/breast/regions/US.zh-Hans.md) |
+| 前列腺癌 | [en](content/cancers/prostate/en.md) | [zh-Hans](content/cancers/prostate/zh-Hans.md) | [SG](content/cancers/prostate/regions/SG.zh-Hans.md) · [US](content/cancers/prostate/regions/US.zh-Hans.md) |
+| 胃癌 | [en](content/cancers/stomach/en.md) | [zh-Hans](content/cancers/stomach/zh-Hans.md) | [SG](content/cancers/stomach/regions/SG.zh-Hans.md) · [US](content/cancers/stomach/regions/US.zh-Hans.md) |
+| 肝癌 | [en](content/cancers/liver/en.md) | [zh-Hans](content/cancers/liver/zh-Hans.md) | [SG](content/cancers/liver/regions/SG.zh-Hans.md) · [US](content/cancers/liver/regions/US.zh-Hans.md) |
 | 卡培他滨 | [en](content/drugs/capecitabine/en.md) | [zh-Hans](content/drugs/capecitabine/zh-Hans.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
 
-六条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
+九条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
 
 ## 一页资料怎么组成
 

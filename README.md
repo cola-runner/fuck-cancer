@@ -14,7 +14,7 @@ fact comes from, so anyone can check it.
 > **Not medical advice.** These pages help you understand information and prepare questions for your own
 > doctor. They do not replace your care team.
 
-> **Status: early draft.** There are six pages so far. None of them has been reviewed by a doctor
+> **Status: early draft.** There are nine pages so far. None of them has been reviewed by a doctor
 > or pharmacist yet. Please do not rely on them for decisions. We are looking for reviewers. See
 > [How to help](#how-to-help).
 
@@ -40,9 +40,12 @@ Under these questions sit topic pages, plus pages for each cancer, medicine, sym
 | Colorectal cancer | [en](content/cancers/colorectal/en.md) | [zh-Hans](content/cancers/colorectal/zh-Hans.md) | [SG](content/cancers/colorectal/regions/SG.md) · [HK](content/cancers/colorectal/regions/HK.md) · [JP](content/cancers/colorectal/regions/JP.md) · [KR](content/cancers/colorectal/regions/KR.md) · [US](content/cancers/colorectal/regions/US.md) · [GB-ENG](content/cancers/colorectal/regions/GB-ENG.md) · [DE](content/cancers/colorectal/regions/DE.md) · [NL](content/cancers/colorectal/regions/NL.md) · [NO](content/cancers/colorectal/regions/NO.md) |
 | Lung cancer | [en](content/cancers/lung/en.md) | [zh-Hans](content/cancers/lung/zh-Hans.md) | [SG](content/cancers/lung/regions/SG.md) · [US](content/cancers/lung/regions/US.md) |
 | Breast cancer | [en](content/cancers/breast/en.md) | [zh-Hans](content/cancers/breast/zh-Hans.md) | [SG](content/cancers/breast/regions/SG.md) · [US](content/cancers/breast/regions/US.md) |
+| Prostate cancer | [en](content/cancers/prostate/en.md) | [zh-Hans](content/cancers/prostate/zh-Hans.md) | [SG](content/cancers/prostate/regions/SG.md) · [US](content/cancers/prostate/regions/US.md) |
+| Stomach cancer | [en](content/cancers/stomach/en.md) | [zh-Hans](content/cancers/stomach/zh-Hans.md) | [SG](content/cancers/stomach/regions/SG.md) · [US](content/cancers/stomach/regions/US.md) |
+| Liver cancer | [en](content/cancers/liver/en.md) | [zh-Hans](content/cancers/liver/zh-Hans.md) | [SG](content/cancers/liver/regions/SG.md) · [US](content/cancers/liver/regions/US.md) |
 | Capecitabine | [en](content/drugs/capecitabine/en.md) | [zh-Hans](content/drugs/capecitabine/zh-Hans.md) | [SG](content/drugs/capecitabine/regions/SG.md) |
 
-All six are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
+All nine are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
 
 ## How a page is built
 
