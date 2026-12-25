@@ -12,7 +12,7 @@ sources:
     url: https://www.nrdo.gov.sg/publications/singapore-cancer-registry-annual-report-2023/
     publisher: National Registry of Diseases Office, Singapore
     use: cited
-    accessed: 2026-11-26
+    accessed: 2026-12-25
   - title: Cancer Drug List
     url: https://www.moh.gov.sg/managing-expenses/schemes-and-subsidies/medishield-life/cancer-drug-list/
     publisher: Ministry of Health, Singapore
@@ -70,6 +70,35 @@ These numbers describe survival during 2013–2017, so they do not reflect the n
 *Source: Health Promotion Board, Singapore Cancer Registry 50th Anniversary Monograph 1968–2017, Appendix E1 (men) and Appendix E2 (women), all ages.*
 
 </details>
+
+## Is survival improving?
+
+Yes, and by a lot. In 1973–1977, about 24 in 100 men with colorectal cancer in Singapore were alive five years after diagnosis, compared with similar people in the general population. In 2019–2023, it was about 64 in 100. For women, it rose from about 26 in 100 to about 65 in 100.
+
+<details>
+<summary>Five-year survival by period (1973–1977 to 2019–2023)</summary>
+
+| Period | Men | Women |
+|---|---|---|
+| 1973–1977 | 24.4% | 26.2% |
+| 1983–1987 | 35.2% | 36.4% |
+| 1993–1997 | 50.4% | 54.3% |
+| 2003–2007 | 54.7% | 57.0% |
+| 2013–2017 | 59.6% | 60.4% |
+| 2019–2023 | 64.2% | 64.6% |
+
+These are five-year age-standardised relative survival rates for colorectal cancer, all stages together.
+
+*Source: NRDO, Singapore Cancer Registry Annual Report 2023, Table 3.1.1 (men) and Table 3.1.2 (women).*
+
+</details>
+
+Two things to keep in mind:
+
+- The rise does not come only from better treatment. Finding cancer earlier can by itself make survival look longer, and more cancers are now found at stage I. In Singapore, the share of colorectal cancers found at stage I rose from 12.5% in 2003–2007 to 18.1% in men and 16.9% in women in 2013–2017.
+- Survival figures describe people who were diagnosed years ago, so they may not reflect the treatments used today.
+
+*Source: NRDO, Singapore Cancer Registry Annual Report 2023, section 3.1 and Tables 3.2.1 and 3.2.2.*
 
 ## All stages together
 
