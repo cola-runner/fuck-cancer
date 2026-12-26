@@ -80,6 +80,8 @@
 | 复查 · 随访计划和症状 | 随访计划；十条不要等的症状 | NCI Follow-Up Medical Care；两份 PDQ 患者版的症状清单；NCI Metastatic Cancer |
 | 复查 · 戒烟 | 戒烟改善前景、帮助恢复、降低肺炎和呼吸衰竭风险、可能降低复发和第二种癌的风险；吸烟易成瘾；不吸烟的人也会得肺癌 | NCI Harms of Cigarette Smoking and Health Benefits of Quitting；NCI Lung Cancer—Patient Version |
 
+**复核（2026-12-26）：** 补写这三节的会话中途断了，没有交回报告。之后重新跑了一遍它留下的核对程序，结果和上面写的一致：180 条里 172 条逐句匹配，8 条世卫清单的说法逐句匹配不上。这 8 条已经对着 PDF 页面图片看过（清单印刷页码第 28 到 34 页，PDF 第 33 到 39 页）：顺铂、卡铂、依托泊苷、紫杉醇、吉西他滨、长春瑞滨名下都有「Non-small cell lung cancer」；厄洛替尼的替代药是 afatinib、gefitinib，用途是「EGFR mutation-positive advanced non-small cell lung cancer」；帕博利珠单抗的肺癌一条写的是「Metastatic non-small cell lung cancer, oncogene-driver wild-type and ≥ 50% PD-L1 expression」「as monotherapy」，替代药是 atezolizumab、cemiplimab；纳武利尤单抗只作为黑色素瘤一条的替代药出现。都和页面写的一致。上一段说的「PDF 第 38、39 页」是 PDF 的页序，印刷页码是第 33、34 页。
+
 ### 世卫清单核对结果（第 24 版，2025 年）
 
 - **为非小细胞肺癌列入的**：顺铂、卡铂、依托泊苷、紫杉醇、吉西他滨、长春瑞滨；厄洛替尼（替代药：阿法替尼、吉非替尼），用途是「EGFR 突变阳性的晚期非小细胞肺癌」；帕博利珠单抗（替代药：阿替利珠单抗、cemiplimab），用途是「转移性非小细胞肺癌，oncogene-driver wild-type，PD-L1 ≥ 50%，单药」。
