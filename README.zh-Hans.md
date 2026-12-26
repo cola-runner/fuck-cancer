@@ -2,7 +2,7 @@
 
 一个开放的肿瘤资料库，用普通人看得懂的话写，给全世界的病人和家属。
 
-[English](README.md)
+[English](README.md) · 简体中文 · [繁體中文](README.zh-Hant.md)
 
 家里有人确诊癌症，第一个问题几乎都一样：**还能活多久？能治好吗？** 权威机构其实写过很好的答案，
 但这些资料很难读，大多只有英文，而且是按某一个国家的医疗体系写的。
@@ -29,17 +29,17 @@
 
 ## 现在有什么
 
-| 页面 | English | 简体中文 | 国家和地区 |
-|---|---|---|---|
-| 还能活多久？（总览） | [en](content/questions/survival/en.md) | [zh-Hans](content/questions/survival/zh-Hans.md) | [SG](content/questions/survival/regions/SG.zh-Hans.md) |
-| 「5 年生存率」是什么意思 | [en](content/topics/five-year-survival/en.md) | [zh-Hans](content/topics/five-year-survival/zh-Hans.md) | [SG](content/topics/five-year-survival/regions/SG.zh-Hans.md) |
-| 结直肠癌 | [en](content/cancers/colorectal/en.md) | [zh-Hans](content/cancers/colorectal/zh-Hans.md) | [SG](content/cancers/colorectal/regions/SG.zh-Hans.md) · [HK](content/cancers/colorectal/regions/HK.zh-Hans.md) · [JP](content/cancers/colorectal/regions/JP.zh-Hans.md) · [KR](content/cancers/colorectal/regions/KR.zh-Hans.md) · [US](content/cancers/colorectal/regions/US.zh-Hans.md) · [GB-ENG](content/cancers/colorectal/regions/GB-ENG.zh-Hans.md) · [DE](content/cancers/colorectal/regions/DE.zh-Hans.md) · [NL](content/cancers/colorectal/regions/NL.zh-Hans.md) · [NO](content/cancers/colorectal/regions/NO.zh-Hans.md) |
-| 肺癌 | [en](content/cancers/lung/en.md) | [zh-Hans](content/cancers/lung/zh-Hans.md) | [SG](content/cancers/lung/regions/SG.zh-Hans.md) · [US](content/cancers/lung/regions/US.zh-Hans.md) |
-| 乳腺癌 | [en](content/cancers/breast/en.md) | [zh-Hans](content/cancers/breast/zh-Hans.md) | [SG](content/cancers/breast/regions/SG.zh-Hans.md) · [US](content/cancers/breast/regions/US.zh-Hans.md) |
-| 前列腺癌 | [en](content/cancers/prostate/en.md) | [zh-Hans](content/cancers/prostate/zh-Hans.md) | [SG](content/cancers/prostate/regions/SG.zh-Hans.md) · [US](content/cancers/prostate/regions/US.zh-Hans.md) |
-| 胃癌 | [en](content/cancers/stomach/en.md) | [zh-Hans](content/cancers/stomach/zh-Hans.md) | [SG](content/cancers/stomach/regions/SG.zh-Hans.md) · [US](content/cancers/stomach/regions/US.zh-Hans.md) |
-| 肝癌 | [en](content/cancers/liver/en.md) | [zh-Hans](content/cancers/liver/zh-Hans.md) | [SG](content/cancers/liver/regions/SG.zh-Hans.md) · [US](content/cancers/liver/regions/US.zh-Hans.md) |
-| 卡培他滨 | [en](content/drugs/capecitabine/en.md) | [zh-Hans](content/drugs/capecitabine/zh-Hans.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
+| 页面 | 语言 | 国家和地区 |
+|---|---|---|
+| 还能活多久？（总览） | [en](content/questions/survival/en.md) · [zh-Hans](content/questions/survival/zh-Hans.md) · [zh-Hant](content/questions/survival/zh-Hant.md) · [ja](content/questions/survival/ja.md) · [ko](content/questions/survival/ko.md) · [de](content/questions/survival/de.md) · [nl](content/questions/survival/nl.md) · [nb](content/questions/survival/nb.md) | [SG](content/questions/survival/regions/SG.zh-Hans.md) |
+| 「5 年生存率」是什么意思 | [en](content/topics/five-year-survival/en.md) · [zh-Hans](content/topics/five-year-survival/zh-Hans.md) · [zh-Hant](content/topics/five-year-survival/zh-Hant.md) · [ja](content/topics/five-year-survival/ja.md) · [ko](content/topics/five-year-survival/ko.md) · [de](content/topics/five-year-survival/de.md) · [nl](content/topics/five-year-survival/nl.md) · [nb](content/topics/five-year-survival/nb.md) | [SG](content/topics/five-year-survival/regions/SG.zh-Hans.md) |
+| 结直肠癌 | [en](content/cancers/colorectal/en.md) · [zh-Hans](content/cancers/colorectal/zh-Hans.md) · [zh-Hant](content/cancers/colorectal/zh-Hant.md) · [ko](content/cancers/colorectal/ko.md) · [de](content/cancers/colorectal/de.md) · [nl](content/cancers/colorectal/nl.md) · [nb](content/cancers/colorectal/nb.md) | [SG](content/cancers/colorectal/regions/SG.zh-Hans.md) · [HK](content/cancers/colorectal/regions/HK.zh-Hans.md) · [JP](content/cancers/colorectal/regions/JP.zh-Hans.md) · [KR](content/cancers/colorectal/regions/KR.zh-Hans.md) · [US](content/cancers/colorectal/regions/US.zh-Hans.md) · [GB-ENG](content/cancers/colorectal/regions/GB-ENG.zh-Hans.md) · [DE](content/cancers/colorectal/regions/DE.zh-Hans.md) · [NL](content/cancers/colorectal/regions/NL.zh-Hans.md) · [NO](content/cancers/colorectal/regions/NO.zh-Hans.md) |
+| 肺癌 | [en](content/cancers/lung/en.md) · [zh-Hans](content/cancers/lung/zh-Hans.md) · [zh-Hant](content/cancers/lung/zh-Hant.md) · [de](content/cancers/lung/de.md) · [nl](content/cancers/lung/nl.md) · [nb](content/cancers/lung/nb.md) | [SG](content/cancers/lung/regions/SG.zh-Hans.md) · [US](content/cancers/lung/regions/US.zh-Hans.md) |
+| 乳腺癌 | [en](content/cancers/breast/en.md) · [zh-Hans](content/cancers/breast/zh-Hans.md) · [zh-Hant](content/cancers/breast/zh-Hant.md) · [nb](content/cancers/breast/nb.md) | [SG](content/cancers/breast/regions/SG.zh-Hans.md) · [US](content/cancers/breast/regions/US.zh-Hans.md) |
+| 前列腺癌 | [en](content/cancers/prostate/en.md) · [zh-Hans](content/cancers/prostate/zh-Hans.md) · [zh-Hant](content/cancers/prostate/zh-Hant.md) · [nl](content/cancers/prostate/nl.md) · [nb](content/cancers/prostate/nb.md) | [SG](content/cancers/prostate/regions/SG.zh-Hans.md) · [US](content/cancers/prostate/regions/US.zh-Hans.md) |
+| 胃癌 | [en](content/cancers/stomach/en.md) · [zh-Hans](content/cancers/stomach/zh-Hans.md) · [zh-Hant](content/cancers/stomach/zh-Hant.md) · [de](content/cancers/stomach/de.md) · [nl](content/cancers/stomach/nl.md) · [nb](content/cancers/stomach/nb.md) | [SG](content/cancers/stomach/regions/SG.zh-Hans.md) · [US](content/cancers/stomach/regions/US.zh-Hans.md) |
+| 肝癌 | [en](content/cancers/liver/en.md) · [zh-Hans](content/cancers/liver/zh-Hans.md) · [zh-Hant](content/cancers/liver/zh-Hant.md) · [de](content/cancers/liver/de.md) · [nl](content/cancers/liver/nl.md) · [nb](content/cancers/liver/nb.md) | [SG](content/cancers/liver/regions/SG.zh-Hans.md) · [US](content/cancers/liver/regions/US.zh-Hans.md) |
+| 卡培他滨 | [en](content/drugs/capecitabine/en.md) · [zh-Hans](content/drugs/capecitabine/zh-Hans.md) · [zh-Hant](content/drugs/capecitabine/zh-Hant.md) · [ja](content/drugs/capecitabine/ja.md) · [ko](content/drugs/capecitabine/ko.md) · [de](content/drugs/capecitabine/de.md) · [nl](content/drugs/capecitabine/nl.md) · [nb](content/drugs/capecitabine/nb.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
 
 九条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
 
@@ -50,7 +50,7 @@
 ```
 content/drugs/capecitabine/
 ├── en.md              # 英文主版本
-├── zh-Hans.md         # 简体中文译本
+├── zh-Hans.md         # 译本：每种语言一个文件（zh-Hans、zh-Hant、ja、ko、de、nl、nb）
 ├── review-notes.md    # 每个说法的依据，以及请审核人确认的地方
 └── regions/
     ├── SG.md          # 新加坡有什么不同：药名、报销、去哪里求助
@@ -58,7 +58,7 @@ content/drugs/capecitabine/
 ```
 
 - **内容**：全世界通用的医学知识，只写一份英文主版本。
-- **语言**：主版本的各种译本。
+- **语言**：主版本的各种译本。译本是 AI 翻译的草稿，还没有经过懂这种语言的医生或药师核对；每一页译文都写明了这一点。
 - **地区**：各地不一样的部分，比如当地的生存数据、药名、能不能报销、急救电话。第一个地区是新加坡。
 
 ## 我们怎么写
