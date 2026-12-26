@@ -47,9 +47,10 @@ Under these questions sit topic pages, plus pages for each cancer, medicine, sym
 | Cervical cancer | [en](content/cancers/cervix/en.md) · [zh-Hans](content/cancers/cervix/zh-Hans.md) | [SG](content/cancers/cervix/regions/SG.md) · [US](content/cancers/cervix/regions/US.md) |
 | Non-Hodgkin lymphoma | [en](content/cancers/non-hodgkin-lymphoma/en.md) · [zh-Hans](content/cancers/non-hodgkin-lymphoma/zh-Hans.md) | [SG](content/cancers/non-hodgkin-lymphoma/regions/SG.md) · [US](content/cancers/non-hodgkin-lymphoma/regions/US.md) |
 | Thyroid cancer | [en](content/cancers/thyroid/en.md) · [zh-Hans](content/cancers/thyroid/zh-Hans.md) | [SG](content/cancers/thyroid/regions/SG.md) · [US](content/cancers/thyroid/regions/US.md) |
+| Esophageal cancer | [en](content/cancers/esophagus/en.md) · [zh-Hans](content/cancers/esophagus/zh-Hans.md) | [SG](content/cancers/esophagus/regions/SG.md) · [US](content/cancers/esophagus/regions/US.md) |
 | Capecitabine | [en](content/drugs/capecitabine/en.md) · [zh-Hans](content/drugs/capecitabine/zh-Hans.md) · [zh-Hant](content/drugs/capecitabine/zh-Hant.md) · [ja](content/drugs/capecitabine/ja.md) · [ko](content/drugs/capecitabine/ko.md) · [de](content/drugs/capecitabine/de.md) · [nl](content/drugs/capecitabine/nl.md) · [nb](content/drugs/capecitabine/nb.md) | [SG](content/drugs/capecitabine/regions/SG.md) |
 
-All thirteen are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
+All fourteen are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
 
 ## How a page is built
 

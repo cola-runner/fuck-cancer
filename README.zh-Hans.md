@@ -43,9 +43,10 @@
 | 宫颈癌 | [en](content/cancers/cervix/en.md) · [zh-Hans](content/cancers/cervix/zh-Hans.md) | [SG](content/cancers/cervix/regions/SG.zh-Hans.md) · [US](content/cancers/cervix/regions/US.zh-Hans.md) |
 | 非霍奇金淋巴瘤 | [en](content/cancers/non-hodgkin-lymphoma/en.md) · [zh-Hans](content/cancers/non-hodgkin-lymphoma/zh-Hans.md) | [SG](content/cancers/non-hodgkin-lymphoma/regions/SG.zh-Hans.md) · [US](content/cancers/non-hodgkin-lymphoma/regions/US.zh-Hans.md) |
 | 甲状腺癌 | [en](content/cancers/thyroid/en.md) · [zh-Hans](content/cancers/thyroid/zh-Hans.md) | [SG](content/cancers/thyroid/regions/SG.zh-Hans.md) · [US](content/cancers/thyroid/regions/US.zh-Hans.md) |
+| 食管癌 | [en](content/cancers/esophagus/en.md) · [zh-Hans](content/cancers/esophagus/zh-Hans.md) | [SG](content/cancers/esophagus/regions/SG.zh-Hans.md) · [US](content/cancers/esophagus/regions/US.zh-Hans.md) |
 | 卡培他滨 | [en](content/drugs/capecitabine/en.md) · [zh-Hans](content/drugs/capecitabine/zh-Hans.md) · [zh-Hant](content/drugs/capecitabine/zh-Hant.md) · [ja](content/drugs/capecitabine/ja.md) · [ko](content/drugs/capecitabine/ko.md) · [de](content/drugs/capecitabine/de.md) · [nl](content/drugs/capecitabine/nl.md) · [nb](content/drugs/capecitabine/nb.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
 
-十三条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
+十四条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
 
 ## 一页资料怎么组成
 
