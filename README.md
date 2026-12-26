@@ -43,9 +43,13 @@ Under these questions sit topic pages, plus pages for each cancer, medicine, sym
 | Prostate cancer | [en](content/cancers/prostate/en.md) · [zh-Hans](content/cancers/prostate/zh-Hans.md) · [zh-Hant](content/cancers/prostate/zh-Hant.md) · [nl](content/cancers/prostate/nl.md) · [nb](content/cancers/prostate/nb.md) | [SG](content/cancers/prostate/regions/SG.md) · [US](content/cancers/prostate/regions/US.md) |
 | Stomach cancer | [en](content/cancers/stomach/en.md) · [zh-Hans](content/cancers/stomach/zh-Hans.md) · [zh-Hant](content/cancers/stomach/zh-Hant.md) · [de](content/cancers/stomach/de.md) · [nl](content/cancers/stomach/nl.md) · [nb](content/cancers/stomach/nb.md) | [SG](content/cancers/stomach/regions/SG.md) · [US](content/cancers/stomach/regions/US.md) |
 | Liver cancer | [en](content/cancers/liver/en.md) · [zh-Hans](content/cancers/liver/zh-Hans.md) · [zh-Hant](content/cancers/liver/zh-Hant.md) · [de](content/cancers/liver/de.md) · [nl](content/cancers/liver/nl.md) · [nb](content/cancers/liver/nb.md) | [SG](content/cancers/liver/regions/SG.md) · [US](content/cancers/liver/regions/US.md) |
+| Pancreatic cancer | [en](content/cancers/pancreas/en.md) · [zh-Hans](content/cancers/pancreas/zh-Hans.md) | [SG](content/cancers/pancreas/regions/SG.md) · [US](content/cancers/pancreas/regions/US.md) |
+| Cervical cancer | [en](content/cancers/cervix/en.md) · [zh-Hans](content/cancers/cervix/zh-Hans.md) | [SG](content/cancers/cervix/regions/SG.md) · [US](content/cancers/cervix/regions/US.md) |
+| Non-Hodgkin lymphoma | [en](content/cancers/non-hodgkin-lymphoma/en.md) · [zh-Hans](content/cancers/non-hodgkin-lymphoma/zh-Hans.md) | [SG](content/cancers/non-hodgkin-lymphoma/regions/SG.md) · [US](content/cancers/non-hodgkin-lymphoma/regions/US.md) |
+| Thyroid cancer | [en](content/cancers/thyroid/en.md) · [zh-Hans](content/cancers/thyroid/zh-Hans.md) | [SG](content/cancers/thyroid/regions/SG.md) · [US](content/cancers/thyroid/regions/US.md) |
 | Capecitabine | [en](content/drugs/capecitabine/en.md) · [zh-Hans](content/drugs/capecitabine/zh-Hans.md) · [zh-Hant](content/drugs/capecitabine/zh-Hant.md) · [ja](content/drugs/capecitabine/ja.md) · [ko](content/drugs/capecitabine/ko.md) · [de](content/drugs/capecitabine/de.md) · [nl](content/drugs/capecitabine/nl.md) · [nb](content/drugs/capecitabine/nb.md) | [SG](content/drugs/capecitabine/regions/SG.md) |
 
-All nine are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
+All thirteen are drafts. Region codes: SG Singapore, HK Hong Kong, JP Japan, KR South Korea, US United States, GB-ENG England, DE Germany, NL Netherlands, NO Norway.
 
 ## How a page is built
 

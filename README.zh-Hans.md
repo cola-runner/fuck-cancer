@@ -39,9 +39,13 @@
 | 前列腺癌 | [en](content/cancers/prostate/en.md) · [zh-Hans](content/cancers/prostate/zh-Hans.md) · [zh-Hant](content/cancers/prostate/zh-Hant.md) · [nl](content/cancers/prostate/nl.md) · [nb](content/cancers/prostate/nb.md) | [SG](content/cancers/prostate/regions/SG.zh-Hans.md) · [US](content/cancers/prostate/regions/US.zh-Hans.md) |
 | 胃癌 | [en](content/cancers/stomach/en.md) · [zh-Hans](content/cancers/stomach/zh-Hans.md) · [zh-Hant](content/cancers/stomach/zh-Hant.md) · [de](content/cancers/stomach/de.md) · [nl](content/cancers/stomach/nl.md) · [nb](content/cancers/stomach/nb.md) | [SG](content/cancers/stomach/regions/SG.zh-Hans.md) · [US](content/cancers/stomach/regions/US.zh-Hans.md) |
 | 肝癌 | [en](content/cancers/liver/en.md) · [zh-Hans](content/cancers/liver/zh-Hans.md) · [zh-Hant](content/cancers/liver/zh-Hant.md) · [de](content/cancers/liver/de.md) · [nl](content/cancers/liver/nl.md) · [nb](content/cancers/liver/nb.md) | [SG](content/cancers/liver/regions/SG.zh-Hans.md) · [US](content/cancers/liver/regions/US.zh-Hans.md) |
+| 胰腺癌 | [en](content/cancers/pancreas/en.md) · [zh-Hans](content/cancers/pancreas/zh-Hans.md) | [SG](content/cancers/pancreas/regions/SG.zh-Hans.md) · [US](content/cancers/pancreas/regions/US.zh-Hans.md) |
+| 宫颈癌 | [en](content/cancers/cervix/en.md) · [zh-Hans](content/cancers/cervix/zh-Hans.md) | [SG](content/cancers/cervix/regions/SG.zh-Hans.md) · [US](content/cancers/cervix/regions/US.zh-Hans.md) |
+| 非霍奇金淋巴瘤 | [en](content/cancers/non-hodgkin-lymphoma/en.md) · [zh-Hans](content/cancers/non-hodgkin-lymphoma/zh-Hans.md) | [SG](content/cancers/non-hodgkin-lymphoma/regions/SG.zh-Hans.md) · [US](content/cancers/non-hodgkin-lymphoma/regions/US.zh-Hans.md) |
+| 甲状腺癌 | [en](content/cancers/thyroid/en.md) · [zh-Hans](content/cancers/thyroid/zh-Hans.md) | [SG](content/cancers/thyroid/regions/SG.zh-Hans.md) · [US](content/cancers/thyroid/regions/US.zh-Hans.md) |
 | 卡培他滨 | [en](content/drugs/capecitabine/en.md) · [zh-Hans](content/drugs/capecitabine/zh-Hans.md) · [zh-Hant](content/drugs/capecitabine/zh-Hant.md) · [ja](content/drugs/capecitabine/ja.md) · [ko](content/drugs/capecitabine/ko.md) · [de](content/drugs/capecitabine/de.md) · [nl](content/drugs/capecitabine/nl.md) · [nb](content/drugs/capecitabine/nb.md) | [SG](content/drugs/capecitabine/regions/SG.zh-Hans.md) |
 
-九条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
+十三条都是草稿。地区代码：SG 新加坡，HK 香港，JP 日本，KR 韩国，US 美国，GB-ENG 英格兰，DE 德国，NL 荷兰，NO 挪威。
 
 ## 一页资料怎么组成
 
