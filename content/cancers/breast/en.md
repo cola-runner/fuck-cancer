@@ -121,6 +121,79 @@ sources:
     use: adapted
     source_updated: 2023-02-22
     accessed: 2026-12-25
+  - title: How Breast Cancer Is Diagnosed
+    url: https://www.cancer.gov/types/breast/diagnosis
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2025-12-02
+    accessed: 2026-12-25
+  - title: Breast Cancer Signs and Symptoms
+    url: https://www.cancer.gov/types/breast/symptoms
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2025-12-02
+    accessed: 2026-12-25
+  - title: Living with Breast Cancer & Survivorship
+    url: https://www.cancer.gov/types/breast/breast-cancer-survivorship
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2025-12-02
+    accessed: 2026-12-25
+  - title: Breast Cancer Treatment (PDQ®)–Health Professional Version
+    url: https://www.cancer.gov/types/breast/hp/breast-treatment-pdq
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2025-04-25
+    accessed: 2026-12-25
+  - title: Drugs Approved for Breast Cancer
+    url: https://www.cancer.gov/about-cancer/treatment/drugs/breast
+    publisher: National Cancer Institute
+    use: adapted           # also the NCI pages for the combinations AC, AC-T, CAF, CMF, FEC and TAC
+    source_updated: 2026-09-23
+    accessed: 2026-12-25
+  - title: "NCI Drug Dictionary: leuprolide acetate"
+    url: https://www.cancer.gov/publications/dictionaries/cancer-drug/def/leuprolide-acetate
+    publisher: National Cancer Institute
+    use: cited             # used only to confirm that leuprolide and leuprorelin are the same medicine
+    accessed: 2026-12-25
+  - title: "NCI Dictionary of Cancer Terms: jaundice, lymphedema"
+    url: https://www.cancer.gov/publications/dictionaries/cancer-terms
+    publisher: National Cancer Institute
+    use: adapted
+    accessed: 2026-12-25
+  - title: Finding Cancer Care
+    url: https://www.cancer.gov/about-cancer/managing-care/finding-cancer-care
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2024-08-28
+    accessed: 2026-12-25
+  - title: Follow-Up Medical Care
+    url: https://www.cancer.gov/about-cancer/coping/survivorship/follow-up-care
+    publisher: National Cancer Institute
+    use: adapted
+    source_updated: 2024-12-02
+    accessed: 2026-12-25
+  - title: HER2 Tumor Marker Test
+    url: https://medlineplus.gov/lab-tests/her2-tumor-marker-test/
+    publisher: MedlinePlus, U.S. National Library of Medicine
+    use: adapted
+    source_updated: 2026-09-29
+    accessed: 2026-12-25
+  - title: "Breast cancer follow-up and management after primary treatment: American Society of Clinical Oncology clinical practice guideline update"
+    url: https://pubmed.ncbi.nlm.nih.gov/23129741/
+    publisher: American Society of Clinical Oncology (Journal of Clinical Oncology, 2013)
+    use: cited             # recommendations stated in our own words with attribution; abstract only
+    accessed: 2026-12-25
+  - title: American Cancer Society/American Society of Clinical Oncology Breast Cancer Survivorship Care Guideline
+    url: https://pubmed.ncbi.nlm.nih.gov/26644543/
+    publisher: American Cancer Society and American Society of Clinical Oncology (Journal of Clinical Oncology, 2016; published online December 2015)
+    use: cited             # recommendations stated in our own words with attribution; abstract only
+    accessed: 2026-12-25
+  - title: WHO Model List of Essential Medicines, 24th list (2025)
+    url: https://www.who.int/publications/i/item/B09474
+    publisher: World Health Organization
+    use: cited
+    accessed: 2026-12-25
   - title: Female Breast Cancer — Cancer Stat Facts
     url: https://seer.cancer.gov/statfacts/html/breast.html
     publisher: National Cancer Institute, SEER Program
@@ -156,7 +229,7 @@ Breast cancer mostly affects women aged 45 and older, but men can get it too, be
 
 *Sources: National Cancer Institute (NCI), What Is Breast Cancer?; NCI, Male Breast Cancer.*
 
-This page is still being written. It starts with the question most people ask first.
+This page starts with the question most people ask first. After that, it sets out what good care usually includes: the tests before treatment, the treatment for each stage, the medicines, and the check-ups afterwards. You can use it to check your own care and to prepare questions for your doctor.
 
 ## How long can I live?
 
@@ -263,6 +336,47 @@ The figures come from each place's own official records. They use different meth
 
 For what these numbers mean, and what they cannot tell you, see [How long can I live? Can it be cured?](../../questions/survival/en.md) and [What does "5-year survival" mean?](../../topics/five-year-survival/en.md)
 
+## Tests before treatment
+
+Before treatment is planned, doctors need to know three things: that it is cancer, what kind of breast cancer it is, and how far it has spread. Finding out how far it has spread is called staging. It is important to know the stage in order to plan treatment.
+
+You can use this list to check what has been done for you. Not everyone needs every test; your doctor chooses the ones that fit your situation.
+
+- **Questions and a physical exam.** The doctor asks about your own and your family's medical history, and does a physical exam, including an exam of the breasts, to feel for lumps or anything else that seems unusual.
+- **Pictures of the breast (imaging).**
+  - A diagnostic mammogram is an x-ray picture of the breast. It often takes more detailed pictures from different angles, to check the abnormal area more closely. At the time of diagnosis, mammograms are taken of both breasts, to rule out cancer in the other breast.
+  - A breast ultrasound uses high-energy sound waves to make pictures of the inside of the breast.
+  - A breast MRI uses a powerful magnet, radio waves and a computer to take detailed pictures of areas inside the breast. Not everyone has one: NCI's summary for doctors lists it as a test to use when there is a medical reason for it.
+- **A biopsy.** A biopsy is the only sure way to diagnose breast cancer. Cells or tissue are removed so that a doctor called a pathologist can study them under a microscope. It may be done with a thin needle (fine-needle aspiration biopsy), or with a wider needle that removes small samples of tissue (core-needle biopsy). Ultrasound, mammography or MRI may be used to guide the needle to the right place. A biopsy may also be done by surgery, to remove part or all of a lump. You will usually go home the same day.
+- **The pathology report.** The pathologist writes the results in a pathology report. If cancer is found, the report says where in the breast the cancer started, such as the ducts; whether it has spread to nearby normal tissue (this is called invasive breast cancer); and the grade of the tumor.
+- **Tests on the cancer cells: hormone receptors and HER2.** All breast cancers are tested for estrogen receptors (ER), progesterone receptors (PR) and HER2. The results are needed to work out the stage and to plan treatment. In most cases, the sample that was used to diagnose the cancer is also used for these tests. HER2 is most commonly tested in one of two ways, and you may see their names on your report: IHC measures the amount of HER2 protein on the cancer cells, and FISH checks for extra copies of the HER2 gene. The cells may also be tested for Ki-67, a protein found only in cells that are dividing. What the results mean is explained in [What else affects the outlook](#what-else-affects-the-outlook) above.
+- **Multigene tests, for some people.** These lab tests look at the activity of genes in the cancer cells. They may help predict the chances that the cancer will spread or come back, and so help you and your doctor decide whether chemotherapy is needed, or whether hormone therapy should continue for longer. They are used for some early-stage breast cancers that have not spread to the lymph nodes or have spread to no more than three. Examples are Oncotype DX, MammaPrint and Breast Cancer Index. They are often done on tumor tissue that was already removed during the biopsy or surgery.
+- **A check of the lymph nodes.** Breast cancer may spread to nearby lymph nodes, such as those under the arm. In a sentinel lymph node biopsy, the surgeon finds and removes the first lymph node to which cancer cells are most likely to spread, and a pathologist checks it for cancer cells. It is usually done at the same time as the operation to remove the tumor, but it can also be done before or after.
+- **Scans to see whether the cancer has spread.** These may include:
+  - a CT scan, which uses a computer linked to an x-ray machine to make detailed pictures of areas inside the body
+  - a bone scan, in which a very small amount of radioactive material is injected into a vein and collects in areas of bone with cancer
+  - a PET scan, which uses a small amount of radioactive sugar injected into a vein; cancer cells show up brighter in the pictures because they take up more sugar than normal cells do
+- **Genetic counseling and testing, for some people.** This is a different kind of test: it looks for a gene change you were born with. It is done on a sample of blood or saliva, or a swab from inside the cheek. It shows whether you were born with a change in the BRCA1 or BRCA2 gene, or in another gene that raises the risk of breast cancer. Knowing this may help your doctor suggest the best treatment: the medicines olaparib and talazoparib, for example, are used for breast cancer with a BRCA1 or BRCA2 change. NCI says genetic testing might be advised if, for example, you:
+  - were diagnosed with breast cancer before age 50
+  - have triple-negative breast cancer
+  - were diagnosed with two or more separate breast cancers, in the same breast or in both breasts
+  - are a man with breast cancer
+  - have a family history of breast cancer or of certain other cancers, such as ovarian, pancreatic or prostate cancer
+  - have a known change in one of these genes in your family
+  - are of Ashkenazi Jewish descent
+
+  A genetic counselor can help you understand whether testing is needed and what the results mean, and can advise whether other members of your family should be tested.
+
+**Ask: "What are my hormone receptor and HER2 results?"** The answer changes which medicines can be used. Hormone therapy works only for cancers that have hormone receptors. The HER2 result helps determine whether medicines that target HER2 will help. If no one has told you these results, ask for them. If these tests have not been done, ask why. The results can also change over time: if the cancer comes back after treatment, another biopsy may be needed to test it again.
+
+**Waiting for results.** Waiting for test results can be stressful. Ask your doctor when the results will be ready and how you will be told. If you do not hear back within the expected time, it is okay to follow up.
+
+**Getting a second opinion.** You may want another doctor to confirm the diagnosis and the treatment plan before you begin treatment. Getting a second opinion is very common, and most doctors welcome it. You will need your test results and reports from the first doctor. The second doctor will review the pathology report, slides and scans. They may agree with the first doctor, suggest changes or another approach, or give you more information about your cancer.
+
+**One thing you can do now:** ask for copies of your pathology report, with the ER, PR and HER2 results, and of your imaging reports, and keep them together. You will need them for a second opinion, and for any doctor you see later.
+
+*Sources: NCI, How Breast Cancer Is Diagnosed; NCI, Tests for Breast Cancer Biomarkers; NCI, Breast Cancer Treatment (PDQ®)–Health Professional Version, "Diagnosis"; NCI, Hormone Therapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Finding Cancer Care; MedlinePlus, HER2 Tumor Marker Test.*
+
 ## How is it treated?
 
 Treatment depends on the stage, on the type of breast cancer (including the hormone receptor and HER2 results), on whether you have started menopause, on whether you are pregnant, on your age and general health, and on what you prefer. You and your cancer care team decide on a plan together. Most people receive more than one type of treatment.
@@ -296,19 +410,7 @@ Surgery and radiation therapy are local treatments: they treat the area with the
 
 *Sources: NCI, Breast Cancer Treatment; NCI, Breast Cancer Surgery; NCI, Triple-Negative Breast Cancer Treatment; NCI, Radiation for Breast Cancer; NCI, Chemotherapy for Breast Cancer; NCI, Hormone Therapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Immunotherapy for Breast Cancer; NCI, Breast Cancer Treatment by Stage.*
 
-<details>
-<summary>Medicine names you may hear</summary>
-
-- **Chemotherapy:** doxorubicin and epirubicin; paclitaxel and docetaxel; cyclophosphamide; carboplatin and cisplatin; capecitabine; fluorouracil (5-FU); methotrexate; gemcitabine; eribulin. Combinations of these drugs may be used.
-- **Hormone therapy:** tamoxifen; the aromatase inhibitors anastrozole, letrozole and exemestane; fulvestrant; and goserelin or leuprolide, which stop the ovaries from making estrogen for a time.
-- **Targeted therapy:** for HER2-positive cancer, for example trastuzumab, pertuzumab, ado-trastuzumab emtansine, trastuzumab deruxtecan, lapatinib, neratinib and tucatinib. For hormone receptor positive cancer, usually given with hormone therapy, for example palbociclib, ribociclib, abemaciclib and everolimus. For cancer with a BRCA1 or BRCA2 mutation, olaparib and talazoparib. For triple-negative cancer, sacituzumab govitecan.
-- **Immunotherapy:** pembrolizumab.
-
-This is not the full list. Which medicines are used depends on the stage, the biomarker test results and other factors. Each medicine will have its own page.
-
-*Sources: NCI, Chemotherapy for Breast Cancer; NCI, Hormone Therapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Immunotherapy for Breast Cancer; NCI, Triple-Negative Breast Cancer Treatment.*
-
-</details>
+The names of the medicines, and how they are combined, are in [The medicines](#the-medicines) below.
 
 ### Usual treatment by stage
 
@@ -369,12 +471,193 @@ Ask only the ones you are ready for.
 
 *Source: NCI, Questions to Ask Your Doctor about Treatment.*
 
+## The medicines
+
+Medicines for breast cancer fall into five groups. Which of them can be used for you depends on the stage and on your test results: the hormone receptors, HER2, and for some medicines a change in the BRCA1 or BRCA2 gene.
+
+### The main medicines, group by group
+
+| Group | Who it is for | What it does | Medicines you are likely to hear about |
+|---|---|---|---|
+| Hormone therapy (endocrine therapy) | Breast cancer that is hormone receptor positive | Blocks the body's ability to make hormones, or interferes with the effects of hormones on the cancer cells | tamoxifen; the aromatase inhibitors anastrozole, letrozole and exemestane; goserelin and leuprolide (also called leuprorelin); fulvestrant |
+| HER2-targeted therapy | Breast cancer that is HER2-positive | Targets the HER2 protein | trastuzumab, pertuzumab, ado-trastuzumab emtansine, trastuzumab deruxtecan |
+| Chemotherapy | Many people with breast cancer, but not everyone | Kills cancer cells or stops them from dividing | doxorubicin, epirubicin, cyclophosphamide, paclitaxel, docetaxel, carboplatin, capecitabine, fluorouracil (5-FU), methotrexate |
+| Other targeted therapy | Depends on the test results | Targets other proteins that control how cancer cells grow, divide and spread | For hormone receptor positive, HER2-negative cancer, given with hormone therapy: palbociclib, ribociclib and abemaciclib (doctors call these CDK4/6 inhibitors). For cancer with a BRCA1 or BRCA2 change: olaparib and talazoparib (PARP inhibitors). For triple-negative cancer: sacituzumab govitecan |
+| Immunotherapy | Triple-negative breast cancer only | Helps the immune system fight the cancer | pembrolizumab |
+
+Chemotherapy is often combined with medicines from the other groups. HER2-positive breast cancer may be treated with both chemotherapy and targeted therapy, such as trastuzumab and pertuzumab. Triple-negative breast cancer may be treated with both chemotherapy and pembrolizumab. Hormone receptor positive breast cancer may be treated with both chemotherapy and hormone therapy.
+
+*Sources: NCI, Hormone Therapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Chemotherapy for Breast Cancer; NCI, Immunotherapy for Breast Cancer; NCI, Triple-Negative Breast Cancer Treatment; NCI, Breast Cancer Treatment (PDQ®)–Health Professional Version; NCI Drug Dictionary, leuprolide acetate.*
+
+### Hormone therapy medicines
+
+Hormone therapy is usually taken for years. There are four kinds of hormone therapy medicine.
+
+| Kind | What it does | Medicines | Who it is used for |
+|---|---|---|---|
+| Medicines that block estrogen in breast cells (doctors call them SERMs) | Attach to the estrogen receptors and block the effects of estrogen in breast cells | tamoxifen, toremifene | Tamoxifen: women before and after menopause. Toremifene: only women after menopause |
+| Aromatase inhibitors | Block an enzyme called aromatase, which the body uses to make estrogen | anastrozole, letrozole, exemestane | Mainly women after menopause. Women who have not gone through menopause can take them if they are given together with a medicine that stops the ovaries from working |
+| Medicines that stop the ovaries from making estrogen for a time (GnRH agonists, also called LHRH agonists) | Interfere with the signals that tell the ovaries to make estrogen | goserelin, leuprolide (leuprorelin) | Women who have not gone through menopause |
+| Medicines that block and destroy estrogen receptors (SERDs) | Attach strongly to the estrogen receptors, block the effects of estrogen and destroy the receptors | fulvestrant; also camizestrant, elacestrant and vepdegestrant | Fulvestrant is one of the medicines NCI lists for hormone receptor positive breast cancer that has spread or come back |
+
+Things that are useful to know:
+
+- After surgery, hormone therapy is given to lower the risk that the cancer comes back or that a new breast cancer develops. Tamoxifen, aromatase inhibitors and medicines that stop the ovaries from working may all be used for this.
+- People do not always stay on the same medicine. One common approach is to take tamoxifen for 2 or 3 years, followed by an aromatase inhibitor for 2 or 3 years.
+- The ovaries can also be stopped from working permanently, by an operation to remove them or by radiation.
+- For men: men with early-stage, estrogen receptor positive breast cancer who have hormone therapy after surgery are usually treated first with tamoxifen. Men with advanced breast cancer who take an aromatase inhibitor are also given goserelin or leuprolide.
+- Some other medicines can make tamoxifen work less well. See [Side effects](#side-effects) above.
+
+*Source: NCI, Hormone Therapy for Breast Cancer.*
+
+### What the combination names mean
+
+Chemotherapy medicines are often given together, because combinations usually work better than single drugs: different drugs kill cancer cells in different ways. Doctors often use a short name for a combination. If you see one of these on your treatment plan, this is what it contains:
+
+| Name | What it contains |
+|---|---|
+| AC | doxorubicin and cyclophosphamide |
+| AC-T | doxorubicin and cyclophosphamide, with paclitaxel; in some plans the third medicine is docetaxel |
+| TAC | docetaxel, doxorubicin and cyclophosphamide |
+| CAF | cyclophosphamide, doxorubicin and fluorouracil |
+| CMF | cyclophosphamide, methotrexate and fluorouracil |
+| FEC, also called CEF | fluorouracil, epirubicin and cyclophosphamide |
+| EC | epirubicin and cyclophosphamide |
+| TCH | docetaxel, carboplatin and trastuzumab |
+
+The letters do not always match the generic names. A stands for Adriamycin, a brand name of doxorubicin. T can stand for Taxol (paclitaxel) or for Taxotere (docetaxel), so ask which one is meant.
+
+*Sources: NCI, Drugs Approved for Breast Cancer, and the page for each combination; NCI, Breast Cancer Treatment (PDQ®)–Health Professional Version.*
+
+### Which of them are on the WHO essential medicines list
+
+The World Health Organization (WHO) keeps a list of essential medicines. Cancer medicines are in a part of the list for medicines that need specialist care. The 2025 list includes these medicines for breast cancer:
+
+| Medicine | Form on the WHO list | On the WHO essential medicines list for | Alternatives named by WHO |
+|---|---|---|---|
+| tamoxifen | tablet | early stage breast cancer, breast cancer that has spread | none named |
+| anastrozole | tablet | early stage breast cancer, breast cancer that has spread | other aromatase inhibitors (WHO names the group, not each medicine) |
+| leuprorelin (leuprolide) | injection | early stage breast cancer | goserelin, triptorelin |
+| trastuzumab | injection | early stage HER2-positive breast cancer, HER2-positive breast cancer that has spread | none named |
+| doxorubicin | injection | early stage breast cancer, breast cancer that has spread | none named |
+| cyclophosphamide | injection; tablet or capsule | early stage breast cancer, breast cancer that has spread | none named |
+| paclitaxel | injection | early stage breast cancer, breast cancer that has spread | none named |
+| docetaxel | injection | early stage breast cancer, breast cancer that has spread | none named |
+| carboplatin | injection | early stage breast cancer | none named |
+| fluorouracil | injection | early stage breast cancer | none named |
+| methotrexate | injection; tablet | early stage breast cancer | none named |
+| [capecitabine](../../drugs/capecitabine/en.md) | tablet | breast cancer that has spread | none named |
+| vinorelbine | capsule; injection | breast cancer that has spread | none named |
+
+The alternatives are medicines that WHO says a country may choose instead of the one listed. For trastuzumab, the list says it includes quality-assured biosimilars (medicines made to be highly similar to the original one). The list also includes zoledronic acid, as a supportive medicine for bone disease caused by cancer.
+
+Many of the other medicines on this page are not on the 2025 WHO list for breast cancer:
+
+- **HER2-targeted therapy:** trastuzumab is the only one on the list. Pertuzumab, ado-trastuzumab emtansine and trastuzumab deruxtecan are not on it.
+- **Hormone therapy:** fulvestrant is not on the list. Goserelin is named as an alternative to leuprorelin. Letrozole and exemestane are not listed by name for breast cancer; they are aromatase inhibitors, the group that WHO names as alternatives to anastrozole.
+- **Other targeted therapy:** palbociclib, ribociclib, abemaciclib, olaparib, talazoparib and sacituzumab govitecan are not on the list.
+- **Immunotherapy:** pembrolizumab is on the list for some other cancers, but not for breast cancer.
+- **Chemotherapy:** epirubicin is not on the list.
+
+A medicine that is not on the WHO list may still be used: NCI lists all of the medicines above as treatments for breast cancer. If you are told that one of the medicines on the WHO list is not available where you are treated, ask your doctor why, and what will be used instead.
+
+*Sources: WHO Model List of Essential Medicines, 24th list (2025), sections 8.2.1 to 8.2.5; NCI, Hormone Therapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Chemotherapy for Breast Cancer; NCI, Immunotherapy for Breast Cancer.*
+
+<details>
+<summary>Other medicines you may hear about</summary>
+
+- **More chemotherapy medicines:** cisplatin, gemcitabine, eribulin, ixabepilone and vinorelbine. There are also other forms of two medicines in the table above: liposomal doxorubicin and albumin-bound paclitaxel.
+- **More HER2-targeted medicines:** lapatinib, neratinib, tucatinib and margetuximab. Trastuzumab, and pertuzumab together with trastuzumab, also come in forms that contain hyaluronidase. NCI says that some HER2-targeted medicines, such as trastuzumab deruxtecan, may also be used for HER2-low breast cancer, which has a small amount of HER2 protein on its surface.
+- **More targeted medicines for hormone receptor positive breast cancer:** everolimus, alpelisib, capivasertib, inavolisib and gedatolisib. Sacituzumab govitecan and datopotamab deruxtecan are used for some hormone receptor positive cancers as well as for triple-negative cancer.
+- **Medicines for the bones, when cancer has spread to the bone:** zoledronic acid (also called zoledronate), pamidronate and denosumab. They are used to reduce bone problems caused by the cancer.
+
+Which ones are used depends on the stage, the biomarker test results, the treatments you have already had and other factors. None of the medicines in this folded list is on the 2025 WHO list for breast cancer, except vinorelbine and, as a supportive medicine, zoledronic acid. Cisplatin, gemcitabine, everolimus and liposomal doxorubicin are on the WHO list for other conditions, but not for breast cancer.
+
+The same medicine can be sold under different brand names in different countries. In the United States, for example, trastuzumab is sold as Herceptin, pertuzumab as Perjeta, ado-trastuzumab emtansine as Kadcyla, trastuzumab deruxtecan as Enhertu, anastrozole as Arimidex, letrozole as Femara, exemestane as Aromasin, fulvestrant as Faslodex, goserelin as Zoladex, palbociclib as Ibrance, ribociclib as Kisqali, abemaciclib as Verzenio, olaparib as Lynparza, talazoparib as Talzenna, sacituzumab govitecan as Trodelvy, pembrolizumab as Keytruda, capecitabine as Xeloda and docetaxel as Taxotere. Ask your pharmacist for the generic name, which is the same everywhere.
+
+*Sources: NCI, Chemotherapy for Breast Cancer; NCI, Targeted Therapy for Breast Cancer; NCI, Drugs Approved for Breast Cancer; NCI, Breast Cancer Treatment (PDQ®)–Health Professional Version; WHO Model List of Essential Medicines, 24th list (2025).*
+
+</details>
+
+## Check-ups after treatment
+
+Treatment ending does not mean care ends. Many people who have had breast cancer need to visit their doctor regularly for follow-up exams or tests. The visits are there to look for signs that the cancer has come back, to find a new breast cancer early, and to deal with problems caused by the treatment.
+
+Breast cancer can come back months, years or even decades after treatment has finished. That is why check-ups go on for a long time.
+
+### What the check-ups usually are
+
+For people who have finished treatment for stage I, II or III breast cancer and have no symptoms, NCI's summary for doctors says that acceptable follow-up can be limited to two things:
+
+- a physical exam
+- a mammogram once a year
+
+More tests are not better. Studies that assigned people at random to different kinds of follow-up found that regular bone scans, liver ultrasound, chest x-rays and blood tests of liver function did not improve survival or quality of life, compared with routine physical exams. Even when these tests found cancer that had come back earlier, people did not live longer.
+
+So if you feel well and your doctor does not order scans and blood tests at every visit, that is not a sign that something is being missed. NCI also says that how often to have check-ups, and which tests to use, is still debated.
+
+*Sources: NCI, Living with Breast Cancer & Survivorship; NCI, Metastatic Breast Cancer; NCI, Breast Cancer Treatment (PDQ®)–Health Professional Version, "Posttherapy Surveillance of Stages I, II, and III Breast Cancer".*
+
+### A schedule that is widely used
+
+The American Society of Clinical Oncology (ASCO) has a guideline for people who have finished treatment meant to cure breast cancer. It was published in 2013; its authors reviewed the newer studies and kept the recommendations of the 2006 version. It recommends the following. You can use it to check your own plan.
+
+| What | How often |
+|---|---|
+| A visit with questions about your health and a physical exam | every 3 to 6 months for the first 3 years, every 6 to 12 months in years 4 and 5, then once a year |
+| A mammogram | once a year. After breast-conserving surgery, the first one is done 1 year after the initial mammogram, and at least 6 months after radiation therapy has finished |
+
+- For a person who has no symptoms, and in whom the doctor finds nothing on examination, the guideline does not recommend these tests as routine follow-up: blood counts and blood chemistry tests, bone scans, chest x-rays, ultrasound of the liver or the pelvis, CT scans, PET scans, MRI scans, and blood tests for tumor markers (CEA, CA 15-3 and CA 27.29).
+- A later guideline, from the American Cancer Society and ASCO (published in December 2015), says the same in general terms: regular check-ups with questions about your health and a physical exam, screening for a new breast cancer, and no routine laboratory or imaging tests to look for cancer that has come back in people without symptoms. It also asks doctors to check that people are still taking their hormone therapy, to watch for symptoms after treatment that affect quality of life, and to talk about a healthy lifestyle. That guideline was written for women. Its authors say that for most of its recommendations the evidence is not strong.
+
+This is one guideline; your country may follow another. NCI's page for patients also lists breast MRI, a neurological exam and a pelvic exam among the tests a doctor may do at follow-up visits, so your doctor may have a reason to add a test. Your doctor will adapt the plan to you. What matters is that you have a plan and know what it is.
+
+*Sources: American Society of Clinical Oncology, breast cancer follow-up guideline update, 2013 (abstract); American Cancer Society/American Society of Clinical Oncology Breast Cancer Survivorship Care Guideline, 2015 (abstract); NCI, Living with Breast Cancer & Survivorship.*
+
+### Keep taking hormone therapy for the full course
+
+If you were prescribed hormone therapy, taking it is part of your follow-up care. Studies have shown that hormone therapy, when taken for 5 years or more, can greatly reduce the risk of a new breast cancer, the risk that the cancer comes back, and the risk of dying from breast cancer. For some people, the doctor may suggest continuing for 5 more years.
+
+Taking a medicine for years is hard to keep up, and side effects such as hot flashes and night sweats are common. If side effects are making it difficult for you to continue, talk to your doctor about your options before you stop. Many side effects can be relieved by switching to another hormone therapy or adjusting the dose. Stopping is your decision, but it is better made with your doctor, knowing what the treatment does for you.
+
+*Sources: NCI, Hormone Therapy for Breast Cancer; NCI, How Breast Cancer Is Diagnosed; American Cancer Society/American Society of Clinical Oncology Breast Cancer Survivorship Care Guideline, 2015 (abstract).*
+
+### Ask for a follow-up care plan
+
+When treatment ends, you should receive a follow-up care plan from your cancer doctor or someone on your treatment team. It is a summary of your treatment, with recommendations for your care afterwards. Keep it with your medical records.
+
+At each visit, tell your doctor about any symptoms, pain or concerns that are new or that won't go away. New symptoms do not necessarily mean the cancer has come back, and they may be signs of other conditions, such as an infection or an injury. But NCI says that if you have been treated for breast cancer and develop any unusual symptoms, it is important to contact your doctor right away. Between visits, do not wait for the next appointment if you notice:
+
+- a new lump in or near the breast or under the arm, or a change in the size or shape of the breast
+- changes in the skin of the breast or in the nipple, such as swelling, redness, a rash, dimples, or fluid from the nipple
+- pain in the bones or the back, or a broken bone
+- shortness of breath, or a dry cough that does not go away
+- pain or swelling in the belly, or yellowing of the skin and the whites of the eyes (jaundice)
+- severe headaches, seizures, dizziness, or changes in vision or speech
+- unusual tiredness
+
+Treatment can also leave lasting effects, or cause problems that show up months or years later. One that many people with breast cancer have is lymphedema, a build-up of fluid that causes swelling, usually in an arm or leg. Tell your doctor if you notice it; treatment can help relieve the swelling.
+
+### What you can do yourself
+
+NCI's general advice for people who have had cancer includes: quit smoking, cut down on alcohol, eat a balanced diet, and exercise and stay active. Research suggests that staying active after cancer may help lower the risk of the cancer coming back and lead to longer survival. Talk with your doctor before you begin an exercise program.
+
+### One thing you can do now
+
+Near the end of treatment, ask:
+
+- What tests do I need after treatment is over? How often will I have them?
+- Which doctor(s) should I see for my follow-up care? How often?
+- What symptoms should I watch out for?
+- How long should I take my hormone therapy?
+
+*Sources: NCI, Follow-Up Medical Care; NCI, Breast Cancer Signs and Symptoms; NCI, Metastatic Breast Cancer; NCI, Living with Breast Cancer & Survivorship; NCI Dictionary of Cancer Terms, jaundice and lymphedema. The last question is ours.*
+
 ## Still to come on this page
 
-- Tests before treatment, and how the stage is worked out
-- Common medicines (each will have its own page)
-- Check-ups after treatment
-- Guidelines in your country
+- Pages about side effects and how to cope with them at home
+- A page for each medicine
+- Guidelines in your country, and survival figures for more countries and regions
 
 ---
 
